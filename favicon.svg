@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="넘버 러시">
+  <rect width="108" height="108" rx="24" fill="#101B31"/>
+  <path fill="#55EDC3" d="M21,24H87V75L54,91L21,75Z"/>
+  <path fill="#0F4D48" d="M27,30H81V71L54,84L27,71Z"/>
+  <path fill="#F1FFFA" d="M34,43H43V36H50V70H43V50H34ZM56,36H76V43H63V50H76V70H56V62H69V57H56Z"/>
+</svg>
